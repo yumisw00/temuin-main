@@ -1,0 +1,1169 @@
+<resources>
+    <string name="app_name">temu.in</string>
+    <string name="wordmark_prefix">temu</string>
+    <string name="wordmark_suffix">.in</string>
+
+    <!-- Status Badges -->
+    <string name="status_hilang">Hilang</string>
+    <string name="status_ditemukan">Ditemukan</string>
+    <string name="status_diproses">Diproses</string>
+    <string name="status_selesai">Selesai</string>
+    <string name="status_menunggu_verifikasi">Menunggu Verifikasi</string>
+
+    <!-- Buttons -->
+    <string name="btn_primary">Tombol Utama</string>
+    <string name="btn_secondary">Tombol Sekunder</string>
+    <string name="btn_text">Tombol Teks</string>
+    <string name="btn_disabled">Tombol Nonaktif</string>
+    <string name="btn_loading">Memuat...</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_apply">Terapkan</string>
+    <string name="btn_reset">Atur Ulang</string>
+
+    <!-- Inputs -->
+    <string name="label_email">Email Kampus</string>
+    <string name="placeholder_email">nama@mahasiswa.ac.id</string>
+    <string name="label_password">Kata Sandi</string>
+    <string name="placeholder_password">Minimal 8 karakter</string>
+    <string name="password_toggle_show">Tampilkan kata sandi</string>
+    <string name="password_toggle_hide">Sembunyikan kata sandi</string>
+    <string name="error_input_required">Kolom ini wajib diisi</string>
+
+    <!-- Login Screen (02_masuk) -->
+    <string name="login_title">Selamat Datang Kembali!</string>
+    <string name="login_subtitle">Masuk untuk memantau status laporan dan klaim barang hilang Anda.</string>
+    <string name="login_label_email">Email atau Nomor WhatsApp</string>
+    <string name="login_badge_required">Wajib</string>
+    <string name="login_placeholder_email">Masukkan Email</string>
+    <string name="login_label_password">Kata Sandi</string>
+    <string name="login_placeholder_password">Masukkan kata sandi</string>
+    <string name="login_remember_me">Ingat Saya</string>
+    <string name="login_forgot_password">Lupa Kata Sandi?</string>
+    <string name="login_btn_submit">Masuk ke Akun</string>
+    <string name="login_divider_text">atau masuk dengan</string>
+    <string name="login_btn_google">Masuk dengan Google</string>
+    <string name="login_banner_title">Keamanan Terverifikasi</string>
+    <string name="login_banner_desc">Semua klaim identitas barang diproteksi enkripsi end-to-end temu.in.</string>
+    <string name="login_no_account">Belum punya akun temu.in?</string>
+    <string name="login_register_link">Daftar Sekarang</string>
+    <string name="login_error_email_empty">Email tidak boleh kosong</string>
+    <string name="login_error_email_invalid">Format email tidak valid</string>
+    <string name="login_error_password_empty">Kata sandi tidak boleh kosong</string>
+    <string name="cd_logo">Logo temu.in</string>
+    <string name="cd_logo_google">Logo Google</string>
+    <string name="cd_arrow_forward">Lanjut</string>
+    <string name="cd_verified_security">Keamanan Terverifikasi</string>
+
+    <!-- OTP -->
+    <string name="otp_title">Kode Verifikasi</string>
+    <string name="otp_resend">Kirim ulang kode</string>
+    <string name="otp_resend_countdown">Kirim ulang dalam %1$d dtk</string>
+    <string name="otp_resend_label">Kirim ulang dalam </string>
+    <string name="otp_error_invalid">Kode OTP tidak valid</string>
+    <string name="cd_otp_digit">Digit OTP ke-%1$d</string>
+    <string name="cd_resend_timer">Hitung mundur kirim ulang OTP</string>
+    <string name="cd_selected">Terpilih</string>
+
+    <!-- Filter & Segmented Control -->
+    <string name="filter_status_all">Semua</string>
+    <string name="filter_status_lost">Hilang</string>
+    <string name="filter_status_found">Ditemukan</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_jelajah">Jelajah</string>
+    <string name="nav_lapor">Lapor</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Kategori -->
+    <string name="category_kunci">Kunci</string>
+    <string name="category_elektronik">Elektronik</string>
+    <string name="category_dompet">Dompet</string>
+    <string name="category_dokumen">Dokumen</string>
+    <string name="category_tas">Tas</string>
+    <string name="category_lainnya">Lainnya</string>
+
+    <!-- Banner -->
+    <string name="banner_info_title">Titik Temu Aman</string>
+    <string name="banner_info_desc">Selalu lakukan serah terima di tempat umum yang terang dan terpantau petugas seperti pos satpam atau lobi gedung.</string>
+
+    <!-- Kartu Dummy & Umum -->
+    <string name="card_detail">Detail</string>
+    <string name="card_by_reporter">Oleh: %1$s</string>
+    <string name="card_by_finder">Penemu: %1$s</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_notifications">Notifikasi</string>
+    <string name="cd_unread_badge">Ada notifikasi baru</string>
+    <string name="cd_report_photo">Foto barang laporan</string>
+    <string name="gallery_section_nav">Navigasi (TemuTopBar &amp; TemuBottomNav)</string>
+    <string name="gallery_section_segmented">Segmented Control (FilterSegmentedControl)</string>
+    <string name="dummy_card_title">Kunci Motor Honda Vario</string>
+    <string name="dummy_card_location">Pos Satpam Gedung A</string>
+    <string name="dummy_card_time">2 jam lalu</string>
+    <string name="dummy_card_category">Kunci &amp; Kendaraan</string>
+
+    <!-- Galeri Komponen -->
+    <string name="gallery_title">Galeri Komponen</string>
+    <string name="gallery_subtitle">Design System temu.in (Tahap 1)</string>
+    <string name="gallery_section_buttons">Tombol (TemuButton)</string>
+    <string name="gallery_section_inputs">Kolom Input (TemuTextField &amp; TemuPasswordField)</string>
+    <string name="gallery_section_otp">Kode OTP (OtpInput)</string>
+    <string name="gallery_section_chips">Filter Chip (TemuChip)</string>
+    <string name="gallery_section_badges">Lencana Status (StatusBadge)</string>
+    <string name="gallery_section_categories">Kategori (CategoryTile)</string>
+    <string name="gallery_section_report_card">Kartu Laporan (ReportCard)</string>
+    <string name="gallery_section_banner">Banner Informasi (InfoBanner)</string>
+    <string name="gallery_section_sheet">Lembar Bawah (TemuBottomSheet)</string>
+    <string name="gallery_open_sheet">Buka TemuBottomSheet</string>
+    <string name="gallery_sheet_title">Filter Pencarian</string>
+    <string name="gallery_sheet_desc">Gunakan filter untuk mempersempit daftar barang temuan atau kehilangan di area kampus.</string>
+    <string name="gallery_topbar_action">Notifikasi</string>
+
+    <!-- Galat Autentikasi (Error Mapping) -->
+    <string name="error_auth_invalid_credentials">Email atau kata sandi salah. Silakan periksa kembali.</string>
+    <string name="error_auth_user_already_registered">Email ini sudah terdaftar. Silakan masuk menggunakan akun Anda.</string>
+    <string name="error_auth_weak_password">Kata sandi terlalu lemah. Gunakan minimal 8 karakter.</string>
+    <string name="error_auth_no_connection">Tidak dapat terhubung ke server. Periksa koneksi internet Anda.</string>
+    <string name="error_auth_rate_limit">Terlalu banyak percobaan. Silakan tunggu beberapa saat lagi.</string>
+    <string name="error_auth_generic">Terjadi kesalahan pada sistem. Silakan coba lagi nanti.</string>
+
+    <!-- Layar Splash (01_splash) -->
+    <string name="splash_title">Cari &amp; Lapor Barang Hilang</string>
+    <string name="splash_subtitle">Platform Komunitas &amp; Kehilangan Terpercaya</string>
+    <string name="splash_tagline_quote">“Temukan Kembali yang Berharga”</string>
+    <string name="splash_app_version">temu.in\nv2.4</string>
+    <string name="splash_connecting_status">Menghubungkan ke\njaringan sekitar...</string>
+
+    <!-- Layar Daftar Akun (03_daftar) -->
+    <string name="register_topbar_title">Daftar Akun</string>
+    <string name="register_badge_community">temu.in Komunitas Amanah</string>
+    <string name="register_title">Daftar Akun Baru</string>
+    <string name="register_subtitle">Bergabung dengan jaringan pelapor &amp; penemu barang tercepat di kotamu.</string>
+    <string name="register_btn_google">Daftar Cepat dengan Google</string>
+    <string name="register_divider_text">ATAU ISI FORMULIR</string>
+    <string name="register_label_name">Nama Lengkap</string>
+    <string name="register_placeholder_name">Nama lengkap</string>
+    <string name="register_label_phone">Nomor WhatsApp / HP</string>
+    <string name="register_placeholder_phone">812-3456-7890</string>
+    <string name="register_phone_prefix">+62</string>
+    <string name="register_phone_hint">Nomor HP disimpan untuk koordinasi pengembalian barang.</string>
+    <string name="register_label_email">Email Aktif</string>
+    <string name="register_badge_email">Wajib</string>
+    <string name="register_placeholder_email">namaanda@email.com</string>
+    <string name="register_label_password">Kata Sandi</string>
+    <string name="register_placeholder_password">Minimal 8 karakter unik</string>
+    <string name="register_agreement_prefix">Saya menyetujui </string>
+    <string name="register_agreement_terms">Syarat &amp; Ketentuan</string>
+    <string name="register_agreement_and"> serta </string>
+    <string name="register_agreement_privacy">Kebijakan Privasi</string>
+    <string name="register_agreement_suffix"> temu.in untuk pelaporan amanah.</string>
+    <string name="register_btn_submit">Daftar Sekarang</string>
+    <string name="register_banner_desc">Data Anda dienkripsi end-to-end dan terlindungi aman di bawah standar perlindungan data temu.in.</string>
+    <string name="register_banner_desc_prefix">Data Anda dienkripsi end-to-end dan terlindungi aman di bawah standar perlindungan data </string>
+    <string name="register_banner_desc_suffix">.</string>
+    <string name="register_have_account">Sudah memiliki akun? </string>
+    <string name="register_login_link">Masuk Sekarang</string>
+    <string name="register_error_name_empty">Nama lengkap tidak boleh kosong</string>
+    <string name="register_error_email_empty">Email tidak boleh kosong</string>
+    <string name="register_error_email_invalid">Format email tidak valid</string>
+    <string name="register_error_phone_invalid">Nomor HP hanya angka 8-15 digit</string>
+    <string name="register_error_password_short">Kata sandi minimal 8 karakter</string>
+    <string name="register_error_terms_unaccepted">Anda harus menyetujui Syarat &amp; Ketentuan</string>
+
+    <!-- Fitur Belum Tersedia (Snackbar) -->
+    <string name="feature_coming_soon">Segera hadir</string>
+
+    <!-- Placeholder Tahap 2 & 3 -->
+    <string name="home_placeholder_title">Beranda (Tahap 3)</string>
+    <string name="home_placeholder_subtitle">Masuk sebagai: %1$s</string>
+    <string name="home_placeholder_logout_btn">Keluar</string>
+    <string name="otp_placeholder_title">Verifikasi OTP</string>
+    <string name="otp_placeholder_desc">Kode verifikasi untuk: %1$s</string>
+
+    <!-- Izin (Tahap 2B: 08_izin_lokasi, 09_izin_kamera, 10_izin_notifikasi) -->
+    <string name="permission_btn_later">Nanti Saja</string>
+    <string name="permission_btn_open_settings">Buka Pengaturan</string>
+    <string name="permission_permanently_denied_desc">Izin telah ditolak secara permanen. Buka Pengaturan untuk mengizinkan fitur ini.</string>
+
+    <!-- 08_izin_lokasi -->
+    <string name="location_permission_topbar_title">Izin Lokasi &amp; Gps</string>
+    <string name="location_permission_radius_badge">Radius Aktif 2.5 km</string>
+    <string name="location_permission_title">Izinkan Akses Lokasi</string>
+    <string name="location_permission_subtitle">temu.in membutuhkan lokasi untuk mendeteksi barang hilang dan temuan di sekitarmu secara akurat.</string>
+    <string name="location_permission_benefit_1">Notifikasi barang temuan dalam radius terdekat</string>
+    <string name="location_permission_benefit_2">Pencatatan titik lokasi penemuan otomatis</string>
+    <string name="location_permission_btn_allow">Izinkan Lokasi</string>
+    <string name="location_permission_footer_safe">Lokasi kamu aman dan tidak dibagikan ke pihak ketiga</string>
+
+    <!-- 09_izin_kamera -->
+    <string name="camera_permission_topbar_title">Izin Kamera &amp; Galeri</string>
+    <string name="camera_illustration_focus_active">FOKUS OTOMATIS AKTIF</string>
+    <string name="camera_permission_title">Izinkan Akses Kamera</string>
+    <string name="camera_permission_subtitle">Diperlukan untuk memotret bukti barang temuan serta memindai QR code saat proses serah terima.</string>
+    <string name="camera_permission_benefit_1_title">Ambil foto barang langsung</string>
+    <string name="camera_permission_benefit_1_desc">Unggah detail fisik secara instan tanpa galeri</string>
+    <string name="camera_permission_benefit_2_title">Pindai kode QR serah terima</string>
+    <string name="camera_permission_benefit_2_desc">Verifikasi pemilik sah secara aman &amp; transparan</string>
+    <string name="camera_permission_privacy_notice">Privasi terjaga, temu.in hanya mengakses saat aplikasi dibuka</string>
+    <string name="camera_permission_btn_allow">Izinkan Kamera</string>
+
+    <!-- 10_izin_notifikasi -->
+    <string name="notification_permission_topbar_title">Izin Notifikasi Instan</string>
+    <string name="notification_permission_title">Aktifkan Notifikasi</string>
+    <string name="notification_permission_subtitle">Dapatkan pemberitahuan seketika saat ada barang yang cocok dengan laporanmu atau ada klaim baru.</string>
+    <string name="notification_permission_benefit_1">Update status klaim &amp; pesan secara real-time</string>
+    <string name="notification_permission_benefit_2">Peringatan kecocokan barang terdekat</string>
+    <string name="notification_permission_btn_allow">Izinkan Notifikasi</string>
+    <string name="notification_permission_footer_settings">Kamu dapat mengubah izin ini kapan saja di pengaturan</string>
+
+    <!-- 11_koneksi_terputus -->
+    <string name="no_connection_topbar_title">Pemeriksaan Sistem &amp; Jaringan</string>
+    <string name="no_connection_title">Koneksi Terputus</string>
+    <string name="no_connection_subtitle">Tidak dapat terhubung ke server temu.in. Periksa koneksi internet Wi-Fi atau paket data selulermu.</string>
+    <string name="no_connection_btn_retry">Coba Lagi</string>
+    <string name="no_connection_offline_mode_title">Mode Offline Aktif</string>
+    <string name="no_connection_offline_mode_desc">Data laporan tersimpan dan profil tetap dapat dilihat secara lokal saat offline.</string>
+    <string name="no_connection_quick_steps_header">LANGKAH CEPAT</string>
+    <string name="no_connection_step_airplane">Coba matikan lalu nyalakan Mode Pesawat</string>
+    <string name="no_connection_step_data_access">Pastikan izin akses data aplikasi menyala</string>
+    <string name="no_connection_still_offline">Masih belum terhubung ke internet. Periksa koneksi Anda.</string>
+
+    <!-- Galat Autentikasi Tambahan (Tahap 2C) -->
+    <string name="error_auth_otp_invalid">Kode verifikasi salah atau sudah kedaluwarsa. Silakan minta kode baru.</string>
+    <string name="error_auth_email_rate_limit">Terlalu banyak permintaan pengiriman email. Silakan tunggu beberapa saat.</string>
+    <string name="error_auth_same_password">Kata sandi baru tidak boleh sama dengan kata sandi lama.</string>
+    <string name="error_auth_email_send_failed">Gagal mengirim email konfirmasi dari server Supabase. Pastikan SMTP aktif atau nonaktifkan konfirmasi email di dashboard Supabase.</string>
+
+    <!-- Lupa Kata Sandi (05_lupa_sandi) -->
+    <string name="forgot_password_topbar_title">Lupa Kata Sandi</string>
+    <string name="forgot_password_title">Lupa Kata Sandi?</string>
+    <string name="forgot_password_subtitle">Masukkan Email yang terdaftar untuk menerima kode verifikasi pemulihan akun.</string>
+    <string name="forgot_password_label_email">Alamat Email Terdaftar</string>
+    <string name="forgot_password_placeholder_email">contoh@email.com</string>
+    <string name="forgot_password_btn_submit">Kirim Kode Verifikasi</string>
+    <string name="forgot_password_success_message">Jika email terdaftar, kode verifikasi telah dikirim. Periksa kotak masuk Anda.</string>
+    <string name="forgot_password_error_email_empty">Email tidak boleh kosong</string>
+    <string name="forgot_password_error_email_invalid">Format email tidak valid</string>
+    <string name="forgot_password_remember_text">Ingat kata sandi?</string>
+    <string name="forgot_password_login_link">Masuk ke Akun</string>
+    <string name="forgot_password_emergency_title">Butuh bantuan darurat?</string>
+    <string name="forgot_password_emergency_subtitle">Hubungi Relawan Komunitas</string>
+    <string name="forgot_password_emergency_btn">Bantuan</string>
+    <string name="forgot_password_help_text">Butuh bantuan?</string>
+    <string name="forgot_password_help_link">Hubungi Bantuan</string>
+    <string name="forgot_password_banner_title">Keamanan Terjamin</string>
+    <string name="forgot_password_banner_desc">Kode verifikasi (OTP) akan dikirimkan secara instan untuk memvalidasi identitas akun temu.in Anda.</string>
+
+    <!-- OTP Pemulihan Sandi (06_otp_pemulihan) -->
+    <string name="otp_recovery_topbar_title">Lupa Kata Sandi</string>
+    <string name="otp_recovery_title">Verifikasi Kode OTP</string>
+    <string name="otp_recovery_subtitle">Masukkan 6 digit kode rahasia yang telah dikirimkan ke:</string>
+    <string name="otp_recovery_change_email">Ubah</string>
+    <string name="otp_recovery_resend_label">Kirim ulang kode dalam </string>
+    <string name="otp_recovery_resend_now">Kirim Ulang Kode Sekarang</string>
+    <string name="otp_recovery_btn_verify">Verifikasi &amp; Lanjutkan</string>
+    <string name="otp_recovery_security_title">Jaga Kerahasiaan Akun</string>
+    <string name="otp_recovery_security_desc">Kode OTP bersifat rahasia. Jangan pernah membagikan kode ini kepada siapa pun, termasuk pihak temu.in.</string>
+    <string name="otp_recovery_help_text">Tidak menerima kode atau email tidak aktif?</string>
+    <string name="otp_recovery_help_link">Bantuan Pemulihan</string>
+
+    <!-- Buat Kata Sandi Baru (07_sandi_baru) -->
+    <string name="new_password_topbar_title">Lupa Kata Sandi</string>
+    <string name="new_password_title">Buat Kata Sandi Baru</string>
+    <string name="new_password_subtitle">Masukkan kata sandi baru yang kuat untuk mengamankan akunmu.</string>
+    <string name="new_password_label">Kata Sandi Baru</string>
+    <string name="new_password_placeholder">Minimal 8 karakter</string>
+    <string name="new_password_confirm_label">Konfirmasi Kata Sandi Baru</string>
+    <string name="new_password_confirm_placeholder">Ulangi kata sandi baru</string>
+    <string name="new_password_strength_label">Kekuatan Kata Sandi</string>
+    <string name="new_password_strength_empty">Belum diisi</string>
+    <string name="new_password_strength_weak">Lemah</string>
+    <string name="new_password_strength_medium">Sedang</string>
+    <string name="new_password_strength_strong">Kuat</string>
+    <string name="new_password_rule_min_length">Minimal 8 karakter</string>
+    <string name="new_password_rule_upper_lower">Kombinasi huruf besar &amp; kecil</string>
+    <string name="new_password_rule_number_symbol">Memuat minimal 1 angka atau simbol</string>
+    <string name="new_password_rule_match">Kedua kata sandi cocok</string>
+    <string name="new_password_btn_submit">Simpan Kata Sandi Baru</string>
+    <string name="new_password_success">Kata sandi berhasil diperbarui! Silakan masuk dengan kata sandi baru Anda.</string>
+    <string name="new_password_error_empty">Kata sandi tidak boleh kosong</string>
+    <string name="new_password_error_short">Kata sandi minimal 8 karakter</string>
+    <string name="new_password_error_confirm_empty">Konfirmasi kata sandi tidak boleh kosong</string>
+    <string name="new_password_error_mismatch">Kata sandi tidak sama</string>
+    <string name="new_password_banner_desc">Setelah berhasil diubah, kamu akan otomatis masuk atau diarahkan ke halaman Masuk akun temu.in.</string>
+    <string name="new_password_banner_desc_prefix">Setelah berhasil diubah, kamu akan otomatis masuk atau diarahkan ke halaman Masuk akun </string>
+    <string name="new_password_banner_desc_suffix">.</string>
+    <string name="new_password_help_text">Butuh bantuan?</string>
+    <string name="new_password_help_link">Hubungi Bantuan temu.in</string>
+
+    <!-- OTP Pendaftaran (04_otp_daftar) -->
+    <string name="otp_register_topbar_title">Verifikasi OTP</string>
+    <string name="otp_register_title">Verifikasi OTP</string>
+    <string name="otp_register_subtitle">Kode dikirim ke email %1$s</string>
+    <string name="otp_register_spam_hint">Tidak menerima pesan? Cek folder spam email Anda</string>
+    <string name="otp_register_btn_verify">Verifikasi &amp; Lanjutkan</string>
+    <string name="otp_register_change_email">Ubah alamat email</string>
+    <string name="otp_register_security_title">Keamanan Komunitas temu.in</string>
+    <string name="otp_register_security_desc">Kami tidak pernah meminta kode OTP atau kata sandi lewat panggilan pribadi ataupun agen manapun.</string>
+    <string name="otp_register_help_text">Tidak menerima kode?</string>
+    <string name="cd_help">Bantuan</string>
+
+    <!-- Tahap 3: Beranda (12_beranda) -->
+    <string name="home_location_default">Kampus Pusat • Rektorat</string>
+    <string name="home_greeting">Halo, %1$s</string>
+    <string name="home_greeting_guest">Halo, Teman Kampus</string>
+    <string name="home_user_fallback">Pengguna</string>
+    <string name="home_search_placeholder">Cari barang, lokasi, kategori...</string>
+    <string name="home_section_latest">Terbaru</string>
+    <string name="home_count_reports">%1$d laporan</string>
+    <string name="home_see_all">Lihat Semua</string>
+    <string name="home_filter_all">Semua Area</string>
+    <string name="home_filter_nearest">Terdekat</string>
+    <string name="home_filter_today">Hari Ini</string>
+    <string name="home_filter_campus">Kampus</string>
+    <string name="home_tab_lost">Barang Hilang</string>
+    <string name="home_tab_found">Barang Temuan</string>
+    <string name="report_anonymous">Anonim</string>
+    <string name="status_overlay_hilang">HILANG</string>
+    <string name="status_overlay_ditemukan">DITEMUKAN</string>
+    <string name="status_overlay_verifikasi">VERIFIKASI</string>
+    <string name="status_overlay_selesai">SELESAI</string>
+    <string name="status_overlay_diproses">DIPROSES</string>
+
+    <!-- Tahap 3: Jelajah (13_jelajah_daftar & 14_jelajah_peta) -->
+    <string name="explore_title">Jelajah Barang</string>
+    <string name="explore_search_placeholder">Cari barang hilang atau temuan...</string>
+    <string name="explore_radar_title">Radar Kampus Aktif</string>
+    <string name="explore_radar_desc">14 barang telah terverifikasi kembali minggu ini</string>
+    <string name="explore_radar_screen_title">Radar Kampus</string>
+    <string name="explore_section_latest">Laporan Terbaru</string>
+    <string name="explore_view_list">Daftar</string>
+    <string name="explore_view_map">Peta</string>
+    <string name="explore_map_search_placeholder">Cari barang di sekitar</string>
+    <string name="explore_map_placeholder_title">Peta Interaktif Segera Hadir</string>
+    <string name="explore_map_placeholder_desc">Tampilan peta kampus dengan pin barang dan jangkauan radius sedang disiapkan untuk tahap berikutnya. Gunakan tampilan Daftar untuk menjelajah laporan saat ini.</string>
+    <string name="explore_map_btn_back_list">Lihat Tampilan Daftar</string>
+    <string name="explore_map_selected_nearby">Barang Terpilih di Sekitar</string>
+    <string name="explore_map_near_you">Dekat Anda</string>
+    <string name="explore_voice_search_cd">Pencarian suara</string>
+
+    <!-- Tahap 3: Filter Sheet (17_filter_sheet) -->
+    <string name="filter_sheet_title">Filter Pencarian</string>
+    <string name="filter_sheet_subtitle">Sesuaikan kriteria temuan barang</string>
+    <string name="filter_status_label">Status Laporan</string>
+    <string name="filter_status_hint">Pilih status</string>
+    <string name="filter_category_label">Kategori Barang</string>
+    <string name="filter_category_selected_count">%1$d Dipilih</string>
+    <string name="filter_date_range_label">Rentang Tanggal Penemuan</string>
+    <string name="filter_date_from">Dari</string>
+    <string name="filter_date_to">Sampai</string>
+    <string name="filter_date_today">Hari ini</string>
+    <string name="filter_date_placeholder">Pilih tanggal</string>
+    <string name="filter_order_label">Urutan</string>
+    <string name="filter_order_latest">Terbaru</string>
+    <string name="filter_order_oldest">Terlama</string>
+    <string name="filter_apply_btn">Terapkan Filter</string>
+    <string name="filter_reset_btn">Reset Filter</string>
+    <string name="filter_match_info">%1$d barang cocok di sekitarmu</string>
+    <string name="filter_match_subtitle_all">Semua kategori dalam radius 5 km</string>
+    <string name="filter_match_subtitle_category">%1$s dalam radius 5 km</string>
+
+    <!-- Tahap 3: Hasil Pencarian (15_hasil_kategori & 16_hasil_pencarian) -->
+    <string name="search_result_title">Barang hilang</string>
+    <string name="search_result_count_found">%1$d Barang Ditemukan</string>
+    <string name="search_result_count_lost">%1$d Barang Hilang</string>
+    <string name="search_result_count_all">%1$d Barang</string>
+    <string name="search_result_count_similar">Menampilkan %1$d temuan serupa</string>
+    <string name="search_result_order_prefix">Urutkan: %1$s</string>
+    <string name="search_order_label">Urutkan:</string>
+    <string name="search_area_campus">Area Kampus &amp; Sekitar</string>
+    <string name="search_chip_status_lost">Status: Hilang</string>
+    <string name="search_chip_status_found">Status: Ditemukan</string>
+    <string name="search_chip_category">Kategori: %1$s</string>
+    <string name="search_card_verifying_badge">Proses Verifikasi</string>
+    <string name="search_card_claim_open_info">Klaim masih dibuka sebelum diverifikasi penemu.</string>
+    <string name="search_card_btn_check_claim">Cek Klaim</string>
+    <string name="search_card_btn_claim">Klaim</string>
+    <string name="search_card_btn_contact">Hubungi</string>
+    <string name="search_card_reported_by">Dilaporkan oleh </string>
+    <string name="search_card_entrusted_at">Dititipkan di </string>
+    <string name="search_card_searched_by">Dicari oleh </string>
+    <string name="search_card_finder_role">Penemu</string>
+    <string name="search_radar_banner_title">Belum menemukan barang Anda?</string>
+    <string name="search_radar_banner_desc">Nyalakan radar notifikasi saat barang serupa ditemukan di sekitar Anda.</string>
+    <string name="search_radar_btn">Pasang Radar</string>
+    <string name="cd_profile">Profil</string>
+    <string name="cd_clear_search">Hapus pencarian</string>
+
+    <!-- Tahap 3: Kondisi Kosong & Galat (18_kosong_galat) -->
+    <string name="search_empty_title">Barang Tidak Ditemukan</string>
+    <string name="search_empty_subtitle">Coba kata kunci lain atau periksa filter pencarianmu.</string>
+    <string name="btn_create_lost_report">Buat Laporan Hilang</string>
+    <string name="btn_reset_filter">Reset Filter</string>
+    <string name="btn_retry">Coba Lagi</string>
+    <string name="error_title">Terjadi Kesalahan</string>
+    <string name="error_no_connection">Tidak dapat terhubung ke server. Periksa koneksi internet Anda.</string>
+    <string name="error_load_failed">Gagal memuat data. Silakan coba lagi.</string>
+    <string name="error_report_not_found">Laporan tidak ditemukan.</string>
+
+    <!-- Tahap 3: Detail Barang (19_detail_barang) -->
+    <string name="detail_title">Detail Barang</string>
+    <string name="detail_location_section">Lokasi Penemuan</string>
+    <string name="detail_location_section_lost">Lokasi Kehilangan</string>
+    <string name="detail_location_area_subtitle">Area Kampus • %1$s</string>
+    <string name="detail_accuracy_high">Akurasi Tinggi</string>
+    <string name="detail_accuracy_meters">±12m</string>
+    <string name="detail_radius_safe">Radius Area Aman</string>
+    <string name="detail_get_directions">Petunjuk Arah</string>
+    <string name="detail_desc_section">Deskripsi &amp; Ciri-Ciri Barang</string>
+    <string name="detail_physical_condition">Kondisi Fisik</string>
+    <string name="detail_condition_value">Mulus • Normal</string>
+    <string name="detail_storage_location">Penyimpanan Saat Ini</string>
+    <string name="detail_storage_empty">Belum dititipkan</string>
+    <string name="detail_reporter_section">Pelapor &amp; Penemu</string>
+    <string name="detail_reporter_fallback">Pengguna temu.in</string>
+    <string name="detail_role_security">Petugas Keamanan Kampus</string>
+    <string name="detail_role_student">Mahasiswa</string>
+    <string name="detail_role_verified_member">Anggota Terverifikasi temu.in</string>
+    <string name="detail_role_member">Anggota Komunitas temu.in</string>
+    <string name="detail_rating_reviews">%1$.1f (%2$d ulasan)</string>
+    <string name="detail_rating_none">Belum ada ulasan</string>
+    <string name="detail_returned_count">%1$d Barang Dikembalikan</string>
+    <string name="detail_reply_speed">Biasanya membalas dalam 5 menit</string>
+    <string name="detail_security_title">Prosedur Keamanan Temu.in</string>
+    <string name="detail_security_desc">Untuk keamanan bersama, Anda akan diminta menjawab pertanyaan verifikasi kepemilikan sebelum serah terima.</string>
+    <string name="detail_btn_claim">Klaim Barang Ini</string>
+    <string name="detail_btn_contact">Hubungi Pelapor</string>
+    <string name="detail_btn_manage">Kelola Laporan</string>
+    <string name="detail_btn_chat">Chat</string>
+    <string name="detail_verified_photo">Foto Terverifikasi Satpam</string>
+    <string name="detail_category_prefix">Kategori: %1$s</string>
+    <string name="detail_category_default">Umum</string>
+    <string name="detail_online_status">Online</string>
+    <string name="detail_cd_bookmark">Simpan laporan</string>
+    <string name="detail_cd_share">Bagikan laporan</string>
+    <string name="detail_share_text">Laporan temu.in: %1$s di %2$s</string>
+    <string name="detail_share_chooser">Bagikan laporan</string>
+    <string name="detail_photo_counter">%1$d / %2$d</string>
+    <string name="detail_separator_dot"> • </string>
+
+    <!-- Placeholder Segera Hadir -->
+    <string name="coming_soon_title">Segera Hadir</string>
+    <string name="coming_soon_subtitle">Fitur %1$s sedang disiapkan untuk tahap berikutnya.</string>
+
+    <!-- Tahap 4: Buat Laporan - Umum & Navigasi -->
+    <string name="report_title">Buat Laporan</string>
+    <string name="report_step_1_title">Langkah 1 dari 3: Jenis &amp; Foto</string>
+    <string name="report_step_2_topbar">Detail Barang</string>
+    <string name="report_step_2_title">Langkah 2 dari 3: Detail</string>
+    <string name="report_step_3_topbar">Pertanyaan Validasi</string>
+    <string name="report_step_3_title">Langkah 3 dari 3: Validasi Kepemilikan</string>
+    <string name="report_progress_percent_100">100%</string>
+    <string name="report_btn_next">Lanjut</string>
+    <string name="report_btn_back">Kembali</string>
+
+    <!-- Tahap 4: Langkah 1 - Jenis & Foto (20_laporan_jenis_foto) -->
+    <string name="report_type_section">Pilih Jenis Laporan *</string>
+    <string name="report_type_found_title">Saya Menemukan</string>
+    <string name="report_type_found_desc">Titipkan atau kembalikan barang temuan</string>
+    <string name="report_type_lost_title">Saya Kehilangan</string>
+    <string name="report_type_lost_desc">Buat laporan pencarian cepat komunitas</string>
+    <string name="report_type_selected">Terpilih</string>
+    <string name="report_type_select">Pilih ini</string>
+    <string name="report_photo_section">Foto Bukti Barang *</string>
+    <string name="report_photo_subtitle">Unggah foto sudut jelas (maksimal 3 foto)</string>
+    <string name="report_photo_add">+ Tambah</string>
+    <string name="report_photo_add_hint">Kamera / File</string>
+    <string name="report_photo_empty_slot">Slot Kosong</string>
+    <string name="report_photo_dialog_title">Pilih Sumber Foto</string>
+    <string name="report_photo_source_camera">Ambil dari Kamera</string>
+    <string name="report_photo_source_gallery">Pilih dari Galeri</string>
+    <string name="report_photo_delete_cd">Hapus foto %1$d</string>
+
+    <!-- Tahap 4: Langkah 2 - Detail (21_laporan_detail) -->
+    <string name="report_title_label">Judul Laporan *</string>
+    <string name="report_title_placeholder">Kunci Motor Honda Vario dengan Dompet STNK</string>
+    <string name="report_title_hint">Tuliskan nama barang sesingkat dan sejelas mungkin.</string>
+    <string name="report_category_label">Kategori Barang *</string>
+    <string name="report_event_time_label_found">Waktu Ditemukan *</string>
+    <string name="report_event_time_label_lost">Waktu Hilang *</string>
+    <string name="report_date_label">Tanggal</string>
+    <string name="report_time_label">Jam</string>
+    <string name="report_time_hint">Membantu sistem mencocokkan rekaman CCTV atau linimasa pemilik.</string>
+    <string name="report_location_label_found">Lokasi Penemuan *</string>
+    <string name="report_location_label_lost">Lokasi Kehilangan *</string>
+    <string name="report_location_placeholder">Lobby Gedung Utama Rektorat</string>
+    <string name="report_location_hint">Tandai titik temu barang seakurat mungkin.</string>
+    <string name="report_location_current_btn">Gunakan Lokasi Saat Ini</string>
+    <string name="report_location_accurate_badge">Akurat</string>
+    <string name="report_desc_label">Deskripsi &amp; Ciri-Ciri Utama *</string>
+    <string name="report_desc_placeholder">Ditemukan di bangku tunggu dekat pintu masuk utama. Ada gantungan tali warna merah merk One Heart, remote smartkey hitam ada lecet tipis di sudut bawah.</string>
+    <string name="report_desc_hint">Detail fisik mempercepat verifikasi</string>
+    <string name="report_char_counter">%1$d/%2$d karakter</string>
+    <string name="report_custody_label">Catatan Penitipan (Opsional)</string>
+    <string name="report_custody_placeholder">Misal: Dititipkan di Pos Satpam Gedung A</string>
+    <string name="report_custody_hint">Beri tahu tempat penitipan jika barang sudah diamankan.</string>
+    <string name="report_security_info">Informasi Anda dilindungi protokol keamanan komunitas temu.in.</string>
+    <string name="report_security_highlight">temu.in</string>
+    <string name="report_cd_clear_input">Hapus isian</string>
+    <string name="report_time_picker_title">Pilih Waktu Kejadian</string>
+    <string name="report_date_picker_title">Pilih Tanggal Kejadian</string>
+    <string name="report_picker_confirm">Pilih</string>
+    <string name="report_picker_cancel">Batal</string>
+
+    <!-- Tahap 4: Langkah 3 - Pertanyaan Validasi (22_laporan_validasi) -->
+    <string name="report_mechanism_title">Mekanisme Validasi &amp; Keputusan</string>
+    <string name="report_mechanism_desc_found">Jawaban akan divalidasi oleh sistem temu.in untuk menghitung skor kecocokan klaim, dan Anda sebagai penemu yang memegang keputusan akhir apakah klaim disetujui atau ditolak.</string>
+    <string name="report_mechanism_desc_lost">Pertanyaan ini akan diajukan ke penemu barang untuk memastikan keaslian barang sebelum proses serah terima.</string>
+    <string name="report_question_label">Pertanyaan Rahasia *</string>
+    <string name="report_question_placeholder">Sebutkan gantungan kunci atau goresan unik</string>
+    <string name="report_question_hint">Buat pertanyaan spesifik yang hanya diketahui oleh pemilik sebenarnya.</string>
+    <string name="report_answer_label">Kunci Jawaban Validasi *</string>
+    <string name="report_answer_placeholder">Gantungan pelat nomor B 4123 TZX</string>
+    <string name="report_answer_hint">Aman terenkripsi. Kunci jawaban tidak akan diperlihatkan ke publik.</string>
+    <string name="report_extra_options">OPSI TAMBAHAN</string>
+    <string name="report_option_require_evidence">Wajibkan Foto Bukti Tambahan</string>
+    <string name="report_btn_publish">Terbitkan Laporan</string>
+    <string name="report_publishing">Menerbitkan Laporan...</string>
+
+    <!-- Tahap 4: Konfirmasi Sukses (23_laporan_konfirmasi) -->
+    <string name="report_success_topbar">Konfirmasi Laporan</string>
+    <string name="report_success_status">Status: Aktif &amp; Terverifikasi</string>
+    <string name="report_success_title">Laporan Berhasil Dipublikasikan!</string>
+    <string name="report_success_subtitle">Laporan aktif. Anda akan segera dikabari jika ada kecocokan atau klaim.</string>
+    <string name="report_success_id_label">ID LAPORAN: %1$s</string>
+    <string name="report_success_id_prefix">ID LAPORAN: </string>
+    <string name="report_success_badge_just_now">Baru Saja</string>
+    <string name="report_success_protected_questions">Dilindungi Pertanyaan Validasi</string>
+    <string name="report_success_questions_count">%1$d Qs</string>
+    <string name="report_success_next_steps_title">Langkah Selanjutnya</string>
+    <string name="report_success_step_1">Notifikasi aktif: Radar AI otomatis mencocokkan barang.</string>
+    <string name="report_success_step_2">Tinjau klaim: Verifikasi jawaban penemu atau pemilik.</string>
+    <string name="report_success_step_3">Serah terima: Lakukan di pos keamanan terdekat.</string>
+    <string name="report_success_btn_view_report">Lihat Laporan Saya</string>
+    <string name="report_success_btn_home">Kembali ke Beranda</string>
+    <string name="report_success_loading">Memuat ringkasan laporan...</string>
+    <string name="report_success_title_fallback">Laporan Barang</string>
+    <string name="report_success_location_fallback">-</string>
+    <string name="report_success_cd_profile">Profil saya</string>
+
+    <!-- Tahap 4: Pilih Lokasi (24) -->
+    <string name="pick_location_topbar">Pilih Lokasi</string>
+    <string name="pick_location_btn_confirm">Gunakan Lokasi Ini</string>
+    <string name="pick_location_search_placeholder">Cari nama lobi, lantai, atau gedung...</string>
+    <string name="pick_location_recommended_title">Rekomendasi Area Kampus</string>
+
+    <!-- Dialog Konfirmasi Keluar -->
+    <string name="report_exit_dialog_title">Batalkan Pembuatan Laporan?</string>
+    <string name="report_exit_dialog_desc">Isian yang sudah Anda masukkan akan hilang jika keluar sekarang.</string>
+    <string name="report_exit_dialog_confirm">Ya, Keluar</string>
+    <string name="report_exit_dialog_cancel">Lanjutkan Laporan</string>
+
+    <!-- Validasi & Pesan Galat -->
+    <string name="report_error_type_empty">Pilih jenis laporan terlebih dahulu</string>
+    <string name="report_error_photo_empty">Unggah minimal 1 foto barang</string>
+    <string name="report_error_title_empty">Judul laporan tidak boleh kosong</string>
+    <string name="report_error_title_min">Judul minimal 3 karakter</string>
+    <string name="report_error_category_empty">Pilih kategori barang</string>
+    <string name="report_error_location_empty">Lokasi tidak boleh kosong</string>
+    <string name="report_error_location_min">Lokasi minimal 2 karakter</string>
+    <string name="report_error_desc_empty">Deskripsi tidak boleh kosong</string>
+    <string name="report_error_desc_min">Deskripsi minimal 10 karakter</string>
+    <string name="report_error_question_empty">Pertanyaan verifikasi tidak boleh kosong</string>
+    <string name="report_error_question_min">Pertanyaan minimal 3 karakter</string>
+    <string name="report_error_answer_empty">Kunci jawaban tidak boleh kosong</string>
+    <string name="report_error_upload_failed">Gagal mengunggah foto. Coba lagi.</string>
+    <string name="error_upload_photo">Gagal mengunggah foto. Coba lagi.</string>
+    <string name="report_error_save_failed">Gagal menyimpan laporan. Silakan coba lagi.</string>
+    <string name="report_error_auth_required">Anda harus masuk untuk membuat laporan</string>
+    <string name="report_camera_permission_required">Izin kamera diperlukan untuk mengambil foto</string>
+
+    <!-- Tahap 5: Kode Galat RPC & Klaim -->
+    <string name="error_rpc_not_allowed">Aksi tidak diizinkan untuk akun Anda.</string>
+    <string name="error_rpc_claim_not_pending">Klaim ini sudah tidak dalam status menunggu verifikasi.</string>
+    <string name="error_rpc_report_not_active">Laporan ini sedang tidak aktif atau sedang diproses.</string>
+    <string name="error_rpc_claim_not_approved">Klaim belum disetujui untuk membuat serah terima.</string>
+    <string name="error_rpc_invalid_token">Kode QR atau token serah terima tidak valid.</string>
+    <string name="error_rpc_token_expired">Kode QR serah terima sudah kedaluwarsa. Silakan buat kode baru.</string>
+    <string name="error_rpc_handover_not_pending">Status serah terima tidak valid atau sudah selesai.</string>
+    <string name="error_rpc_report_not_cancellable">Laporan tidak dapat dibatalkan.</string>
+    <string name="error_rpc_claim_not_found">Klaim tidak ditemukan.</string>
+    <string name="error_rpc_report_not_found">Laporan tidak ditemukan.</string>
+    <string name="error_rpc_not_authenticated">Sesi telah berakhir. Silakan masuk kembali.</string>
+    <string name="error_rpc_claim_not_cancellable">Klaim tidak dapat dibatalkan.</string>
+    <string name="error_rpc_handover_already_completed">Serah terima barang sudah pernah diselesaikan.</string>
+    <string name="error_claim_own_report">Anda tidak dapat mengklaim laporan milik sendiri.</string>
+    <string name="error_claim_already_exists">Anda sudah memiliki pengajuan klaim aktif untuk laporan ini.</string>
+    <string name="error_claim_failed">Gagal memproses klaim. Silakan coba lagi.</string>
+
+    <!-- Tahap 5: 25_ajukan_klaim -->
+    <string name="claim_submit_topbar">Ajukan Klaim</string>
+    <string name="claim_rules_title">Aturan Klaim temu.in</string>
+    <string name="claim_rules_desc">Pengklaim wajib menjawab pertanyaan rahasia dan mengunggah foto bukti kepemilikan yang sah untuk diverifikasi penemu.</string>
+    <string name="claim_validation_question_title">PERTANYAAN VALIDASI PENEMU</string>
+    <string name="claim_validation_question_hint">Jawab sedetail mungkin untuk mempermudah verifikasi oleh penemu.</string>
+    <string name="claim_your_answer_label">Jawabanmu *</string>
+    <string name="claim_your_answer_placeholder">Tuliskan ciri spesifik barang yang hanya diketahui pemilik sah</string>
+    <string name="claim_evidence_title">Unggah Foto Bukti Kepemilikan *</string>
+    <string name="claim_evidence_mandatory_tag">Wajib</string>
+    <string name="claim_evidence_subtitle">WAJIB diunggah (STNK, nota pembelian, atau foto lama kepemilikan).</string>
+    <string name="claim_evidence_upload_tap">Ketuk untuk ambil foto / galeri</string>
+    <string name="claim_evidence_upload_spec">Format JPG atau PNG (Maks. 5MB)</string>
+    <string name="claim_evidence_uploaded_badge">Terunggah Terenkripsi</string>
+    <string name="claim_agreement_text">Saya menyatakan dengan jujur bahwa barang ini adalah milik saya sah dan siap bertanggung jawab penuh secara hukum atas klaim ini.</string>
+    <string name="claim_submit_btn">Kirim Klaim</string>
+    <string name="claim_submit_footer_note">Jawab pertanyaan dan centang persetujuan untuk mengaktifkan tombol klaim</string>
+    <string name="claim_submit_submitting">Mengirim Klaim...</string>
+    <string name="claim_submit_success">Klaim berhasil dikirim! Menunggu verifikasi penemu.</string>
+    <string name="claim_error_empty_answer">Jawaban verifikasi wajib diisi</string>
+    <string name="claim_error_empty_evidence">Foto bukti kepemilikan wajib diunggah</string>
+    <string name="claim_error_unagreed">Harap centang pernyataan kejujuran kepemilikan</string>
+    <string name="claim_char_counter">%1$d/%2$d</string>
+    <string name="claim_evidence_size_kb">%1$d KB</string>
+    <string name="claim_cd_remove_evidence">Hapus foto bukti</string>
+
+    <!-- Tahap 5: 26_status_klaim -->
+    <string name="claim_status_topbar">Status Klaim</string>
+    <string name="claim_status_stepper_title">Proses Verifikasi Kepemilikan</string>
+    <string name="claim_step_submitted_title">Klaim Dikirim</string>
+    <string name="claim_step_submitted_desc">Laporan klaim berhasil masuk ke penemu.</string>
+    <string name="claim_step_reviewing_title">Ditinjau Penemu</string>
+    <string name="claim_step_reviewing_desc">Penemu membandingkan deskripsi bukti Anda.</string>
+    <string name="claim_step_reviewing_badge">Sedang Dicek</string>
+    <string name="claim_step_approved_title">Klaim Disetujui</string>
+    <string name="claim_step_approved_desc">Membuka kontak &amp; lokasi penyerahan.</string>
+    <string name="claim_step_handover_title">Serah Terima &amp; Selesai</string>
+    <string name="claim_step_handover_desc">Validasi kode serah terima barang langsung.</string>
+    <string name="claim_step_rejected_title">Klaim Ditolak</string>
+    <string name="claim_step_rejected_desc">Alasan penolakan: %1$s</string>
+    <string name="claim_step_cancelled_title">Klaim Dibatalkan</string>
+    <string name="claim_step_cancelled_desc">Pengajuan klaim ini telah dibatalkan.</string>
+    <string name="claim_qa_title">Jawaban &amp; Bukti Saya</string>
+    <string name="claim_qa_badge_confidential">Rahasia Pengklaim</string>
+    <string name="claim_qa_question_label">Pertanyaan Penemu</string>
+    <string name="claim_qa_answer_label">Jawaban Anda</string>
+    <string name="claim_qa_evidence_label">Foto Bukti Terlampir</string>
+    <string name="claim_btn_scan_qr">Pindai QR Serah Terima</string>
+    <string name="claim_btn_cancel">Batalkan Klaim</string>
+    <string name="claim_cancel_dialog_title">Batalkan Pengajuan Klaim?</string>
+    <string name="claim_cancel_dialog_desc">Apakah Anda yakin ingin membatalkan pengajuan klaim ini? Tindakan ini tidak dapat diurungkan.</string>
+    <string name="claim_cancel_dialog_confirm">Ya, Batalkan</string>
+    <string name="claim_cancel_dialog_dismiss">Kembali</string>
+    <string name="claim_cancel_success">Klaim berhasil dibatalkan.</string>
+    <string name="claim_status_approved">Disetujui</string>
+    <string name="claim_status_rejected">Ditolak</string>
+    <string name="claim_status_cancelled">Dibatalkan</string>
+    <string name="claim_rejection_reason_fallback">-</string>
+    <string name="claim_evidence_filename_format">bukti_identitas_%1$d.jpg</string>
+
+    <!-- Tahap 5: 27_kelola_laporan_qr -->
+    <string name="manage_report_topbar">Detail &amp; Kelola Laporan</string>
+    <string name="manage_report_ready_badge">SIAP SERAH TERIMA</string>
+    <string name="manage_report_qr_section_title">Token Serah Terima Resmi</string>
+    <string name="manage_report_qr_section_sub">Tunjukkan saat serah terima langsung</string>
+    <string name="manage_report_qr_badge_active">AKTIF</string>
+    <string name="manage_report_qr_expires_in">Berlaku selama %1$02d:%2$02d menit</string>
+    <string name="manage_report_qr_expired_badge">KEDALUWARSA</string>
+    <string name="manage_report_qr_instructions">Tunjukkan QR Code ini kepada penemu atau petugas pos pengamanan untuk validasi serah terima barang.</string>
+    <string name="manage_report_btn_create_qr">Buat Token QR Serah Terima</string>
+    <string name="manage_report_creating_qr">Membuat Token QR...</string>
+    <string name="manage_report_btn_view_claims">Lihat Klaim Masuk (%1$d)</string>
+    <string name="manage_report_data_title">Data Laporan Barang</string>
+    <string name="manage_report_status_verified">Klaim Terverifikasi</string>
+    <string name="manage_report_item_title_label">Judul Barang</string>
+    <string name="manage_report_category_label">Kategori</string>
+    <string name="manage_report_desc_label">Deskripsi Detail</string>
+    <string name="manage_report_photos_label">Foto Barang (Maks. 3 Foto)</string>
+    <string name="manage_report_photos_count">%1$d dari %2$d diunggah</string>
+    <string name="manage_report_location_label">Lokasi Terakhir Dilihat</string>
+    <string name="manage_report_questions_locked">Pertanyaan keamanan terkunci (ada klaim serah terima)</string>
+    <string name="manage_report_btn_save">Simpan Perubahan Laporan</string>
+    <string name="manage_report_btn_cancel_report">Arsipkan / Batalkan Laporan</string>
+    <string name="manage_report_cancel_dialog_title">Batalkan Laporan Barang?</string>
+    <string name="manage_report_cancel_dialog_desc">Laporan ini akan dibatalkan dan semua klaim pending akan otomatis ditolak. Yakin ingin melanjutkan?</string>
+    <string name="manage_report_cancel_dialog_confirm">Ya, Batalkan Laporan</string>
+    <string name="manage_report_cancel_dialog_dismiss">Batal</string>
+    <string name="manage_report_cancel_success">Laporan berhasil dibatalkan.</string>
+    <string name="manage_report_code_copied">Kode berhasil disalin ke clipboard</string>
+    <string name="manage_report_id_format">ID: #TMP-%1$s</string>
+    <string name="manage_report_cd_qr_code">Kode QR serah terima</string>
+    <string name="manage_report_cd_copy_token">Salin kode token</string>
+    <string name="manage_report_photo_primary">Utama</string>
+    <string name="manage_report_photo_add">Tambah</string>
+    <string name="manage_report_btn_change_location">Ubah</string>
+    <string name="manage_report_btn_recreate_qr">Buat Ulang Token QR</string>
+    <string name="manage_report_qr_expired_desc">Token serah terima telah kedaluwarsa. Buat token baru saat siap melakukan serah terima.</string>
+    <string name="manage_report_help_dialog_title">Bantuan Kelola Laporan</string>
+    <string name="manage_report_help_dialog_desc">Buat dan tunjukkan Token QR Serah Terima saat bertemu langsung dengan pengklaim di titik temu aman. Token berlaku selama 10 menit dan dapat dibuat ulang jika kedaluwarsa.</string>
+    <string name="manage_report_locked_dialog_title">Pertanyaan Keamanan Terkunci</string>
+    <string name="manage_report_locked_dialog_desc">Pertanyaan validasi tidak dapat diubah selama ada klaim yang sedang diproses untuk serah terima demi menjaga keadilan verifikasi.</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Tahap 5: 28_klaim_masuk -->
+    <string name="incoming_claims_topbar">Klaim Masuk</string>
+    <string name="incoming_claims_count_badge">%1$d Klaim</string>
+    <string name="incoming_claims_banner">Menyetujui 1 klaim akan otomatis menolak klaim lainnya dan membuka obrolan serah terima.</string>
+    <string name="incoming_claims_list_header">Daftar Pengajuan</string>
+    <string name="incoming_claims_sort_label">Urutkan: Terbaru</string>
+    <string name="incoming_claims_empty_title">Belum Ada Klaim Masuk</string>
+    <string name="incoming_claims_empty_desc">Pengajuan klaim dari pemilik sah akan muncul di sini.</string>
+    <string name="incoming_claims_match_percent">Cocok %1$d%%</string>
+    <string name="incoming_claims_answer_prefix">Jawaban Ciri Khusus:</string>
+    <string name="incoming_claims_attachment_label">Lihat Foto Bukti Terlampir</string>
+    <string name="incoming_claims_btn_reject">Tolak</string>
+    <string name="incoming_claims_btn_approve">Setujui</string>
+    <string name="incoming_claims_dialog_approve_title">Setujui Klaim Ini?</string>
+    <string name="incoming_claims_dialog_approve_desc">Klaim ini akan disetujui. Klaim pending lainnya akan otomatis ditolak dan ruang obrolan akan dibuka.</string>
+    <string name="incoming_claims_dialog_approve_confirm">Ya, Setujui</string>
+    <string name="incoming_claims_dialog_reject_title">Tolak Pengajuan Klaim</string>
+    <string name="incoming_claims_dialog_reject_desc">Masukkan alasan penolakan untuk pengklaim (opsional):</string>
+    <string name="incoming_claims_dialog_reject_reason_placeholder">Alasan penolakan (misal: ciri khusus tidak sesuai)</string>
+    <string name="incoming_claims_dialog_reject_confirm">Tolak Klaim</string>
+    <string name="incoming_claims_dialog_cancel">Batal</string>
+    <string name="incoming_claims_approve_success">Klaim berhasil disetujui!</string>
+    <string name="incoming_claims_reject_success">Klaim telah ditolak.</string>
+    <string name="incoming_claims_evidence_dialog_title">Foto Bukti Kepemilikan</string>
+    <string name="incoming_claims_cd_evidence_photo">Foto bukti kepemilikan pengklaim</string>
+    <string name="incoming_claims_cd_verified">Pengguna terverifikasi</string>
+
+    <!-- Tahap 5: 29_scan_qr -->
+    <string name="scan_qr_top_pill">Pindai QR Code Pengklaim</string>
+    <string name="scan_qr_status_searching">Mencari Kode QR temu.in...</string>
+    <string name="scan_qr_instructions">Arahkan kamera ke QR Code di layar HP pengklaim untuk validasi serah terima.</string>
+    <string name="scan_qr_manual_input_btn">Input Kode Manual (TMU-...)</string>
+    <string name="scan_qr_manual_dialog_title">Input Kode Serah Terima</string>
+    <string name="scan_qr_manual_dialog_desc">Masukkan kode serah terima yang tertera di bawah QR Code pemilik laporan:</string>
+    <string name="scan_qr_manual_dialog_placeholder">Masukkan kode token</string>
+    <string name="scan_qr_manual_dialog_submit">Validasi Kode</string>
+    <string name="scan_qr_manual_dialog_cancel">Batal</string>
+    <string name="scan_qr_manual_coming_soon">Segera hadir</string>
+    <string name="scan_qr_permission_required">Izin kamera diperlukan untuk memindai kode QR serah terima.</string>
+    <string name="scan_qr_grant_permission">Beri Izin Kamera</string>
+    <string name="scan_qr_verifying">Memverifikasi Kode Serah Terima...</string>
+    <string name="scan_qr_claimant_fallback">Pengklaim</string>
+    <string name="scan_qr_claim_verified">Klaim Terverifikasi</string>
+    <string name="scan_qr_cd_close">Tutup pemindai</string>
+    <string name="scan_qr_cd_torch">Nyalakan atau matikan lampu kilat</string>
+    <string name="scan_qr_cd_refresh">Muat ulang data klaim</string>
+
+    <!-- Tahap 5: 30_dialog_serah_terima -->
+    <string name="handover_dialog_title">Apakah barang sudah berhasil diserahkan?</string>
+    <string name="handover_dialog_subtitle">Pastikan barang sudah dicek dan diterima langsung. Status laporan akan otomatis selesai dan ditutup.</string>
+    <string name="handover_badge_verified">KLAIM TERVERIFIKASI</string>
+    <string name="handover_received_from">Diterima dari %1$s</string>
+    <string name="handover_rating_title">Beri Penilaian Temu</string>
+    <string name="handover_rating_hint_tap">Ketuk untuk menilai</string>
+    <string name="handover_rating_instruction">Ketuk bintang untuk memberi penilaian</string>
+    <string name="handover_rating_comment_placeholder">Tulis ulasan pengalaman serah terima (opsional)</string>
+    <string name="handover_btn_confirm">Ya, Barang Sudah Diterima</string>
+    <string name="handover_btn_cancel">Batal / Belum Selesai</string>
+    <string name="handover_submitting">Menyelesaikan Serah Terima...</string>
+    <string name="handover_success">Serah terima berhasil diselesaikan! Terima kasih.</string>
+    <string name="handover_received_from_prefix">Diterima dari </string>
+    <string name="handover_finder_fallback">Penemu</string>
+    <string name="handover_cd_star">Bintang %1$d</string>
+
+    <!-- Tahap 6: 31_pesan_daftar -->
+    <string name="chat_list_title">Pesan</string>
+    <string name="chat_list_subtitle">Komunikasi &amp; serah terima barang</string>
+    <string name="chat_list_inbox_header">KOTAK MASUK</string>
+    <string name="chat_list_mark_all_read">Tandai dibaca</string>
+    <string name="chat_tab_all">Semua</string>
+    <string name="chat_tab_active">Aktif</string>
+    <string name="chat_tab_completed">Selesai</string>
+    <string name="chat_security_banner">Gunakan pos satpam atau tempat umum resmi untuk validasi fisik demi keamanan Anda.</string>
+    <string name="chat_empty_title">Belum Ada Pesan</string>
+    <string name="chat_empty_desc">Percakapan otomatis terbuka saat klaim disetujui.</string>
+    <string name="chat_role_finder">Penemu</string>
+    <string name="chat_role_owner">Pemilik</string>
+    <string name="chat_status_claim_approved">Klaim Disetujui</string>
+    <string name="chat_status_waiting_confirm">Menunggu Konfirmasi</string>
+    <string name="chat_status_completed">Selesai &amp; Dikembalikan</string>
+    <string name="chat_read_receipt">Dibaca</string>
+    <string name="chat_archive_status">Arsip %1$s</string>
+    <string name="chat_time_yesterday">Kemarin</string>
+    <string name="chat_search_placeholder">Cari pesan, orang, atau barang...</string>
+    <string name="chat_cd_search">Cari percakapan</string>
+    <string name="chat_cd_menu">Menu pesan</string>
+    <string name="chat_cd_clear">Hapus pencarian</string>
+    <string name="chat_cd_close_banner">Tutup banner keamanan</string>
+    <string name="chat_cd_verified">Pengguna terverifikasi</string>
+    <string name="chat_media_preview_label">\"[Foto]\"</string>
+    <string name="chat_archive_fallback">Arsip</string>
+    <string name="chat_avatar_initial_fallback">U</string>
+
+    <!-- Tahap 6: 32_chat_ruang & 33_chat_arsip -->
+    <string name="chat_room_online">Online</string>
+    <string name="chat_room_offline">Offline</string>
+    <string name="chat_room_reconnecting">Menghubungkan kembali...</string>
+    <string name="chat_room_btn_detail">Detail</string>
+    <string name="chat_room_safety_tips">Tips: Jangan bagikan PIN / data sensitif kepada siapa pun.</string>
+    <string name="chat_room_date_today">Hari ini</string>
+    <string name="chat_room_physical_proof">Bukti Fisik</string>
+    <string name="chat_room_safe_meeting_title">Titik Temu Aman</string>
+    <string name="chat_room_btn_maps">Buka di Maps</string>
+    <string name="chat_room_input_placeholder">Tulis pesan...</string>
+    <string name="chat_room_archive_pill">ARSIP • MODE HANYA-BACA</string>
+    <string name="chat_room_handover_success_title">Serah Terima Berhasil!</string>
+    <string name="chat_room_handover_success_sub">Validasi Dua Sisi Terverifikasi • ID #%1$s</string>
+    <string name="chat_room_handover_desc">Barang telah berhasil diserahkan pada %1$s. Kedua pihak telah memvalidasi serah terima di %2$s. Sesi obrolan ini kini diarsipkan secara permanen dan bersifat hanya-baca (read-only).</string>
+    <string name="chat_room_rating_label">Ulasan &amp; Rating Anda:</string>
+    <string name="chat_room_btn_view_report_doc">Lihat Berita Acara</string>
+    <string name="chat_room_kindness_title">Kebaikan ke-%1$s terlaksana!</string>
+    <string name="chat_room_kindness_desc">Komunitas temu.in saling menjaga kebaikan bersama.</string>
+    <string name="chat_room_input_archived">Sesi percakapan ini telah berakhir dan diarsipkan</string>
+    <string name="chat_room_audit_footer">Riwayat percakapan disimpan aman untuk audit klaim temu.in</string>
+    <string name="chat_room_send">Kirim</string>
+    <string name="chat_room_attach_photo">Unggah Foto</string>
+    <string name="chat_room_uploading_photo">Mengunggah foto...</string>
+    <string name="chat_room_user_blocked_notice">Pengguna ini diblokir. Anda tidak dapat mengirim pesan.</string>
+    <string name="chat_room_photo_picker_title">Kirim Foto</string>
+    <string name="chat_room_cd_menu">Menu pengguna</string>
+    <string name="chat_room_cd_photo">Foto chat</string>
+    <string name="chat_room_cd_camera">Pilih foto</string>
+    <string name="chat_room_type_found">Temuan</string>
+    <string name="chat_room_type_lost">Kehilangan</string>
+    <string name="chat_room_safety_tips_prefix">Tips: </string>
+    <string name="chat_room_safety_tips_body">Jangan bagikan PIN / data sensitif kepada siapa pun.</string>
+    <string name="chat_room_date_today_format">Hari ini, %1$s</string>
+    <string name="chat_room_date_yesterday_format">Kemarin, %1$s</string>
+    <string name="chat_room_status_closed">Ditutup</string>
+    <string name="chat_room_status_archived">Diarsipkan</string>
+    <string name="chat_room_status_read">Dibaca</string>
+    <string name="chat_room_status_delivered">Terkirim</string>
+    <string name="chat_room_status_sending">Mengirim</string>
+    <string name="chat_room_safe_meeting_subtitle">Area Pos Satpam Terverifikasi Kampus</string>
+    <string name="chat_room_berita_acara_feature">Berita Acara</string>
+    <string name="chat_room_handover_success_sub_no_id">Validasi Dua Sisi Terverifikasi</string>
+    <string name="chat_room_handover_location_fallback">Pos Satpam</string>
+    <string name="chat_room_handover_date_fallback">waktu serah terima</string>
+    <string name="chat_room_kindness_title_generic">Kebaikan komunitas terlaksana!</string>
+
+    <!-- Tahap 6: 34_menu_pengguna -->
+    <string name="user_menu_verified">TERVERIFIKASI</string>
+    <string name="user_menu_finder_role">Penemu Barang</string>
+    <string name="user_menu_owner_role">Pemilik Barang</string>
+    <string name="user_menu_view_profile">Lihat Profil Pengguna</string>
+    <string name="user_menu_view_profile_desc">Cek reputasi &amp; verifikasi</string>
+    <string name="user_menu_report">Laporkan Pengguna</string>
+    <string name="user_menu_report_desc">Laporkan pelanggaran/indikasi penipuan</string>
+    <string name="user_menu_block">Blokir Pengguna</string>
+    <string name="user_menu_block_desc">Hentikan pesan dari pengguna ini</string>
+    <string name="user_menu_unblock">Buka Blokir</string>
+    <string name="user_menu_unblock_desc">Izinkan kembali pesan dari pengguna ini</string>
+    <string name="user_menu_close">Tutup</string>
+    <string name="user_block_dialog_title">Blokir Pengguna Ini?</string>
+    <string name="user_block_dialog_desc">Pengguna ini tidak dapat mengirimkan pesan lagi kepada Anda. Riwayat percakapan akan tetap tersimpan aman.</string>
+    <string name="user_block_dialog_confirm">Ya, Blokir</string>
+    <string name="user_block_dialog_cancel">Batal</string>
+    <string name="user_block_success">Pengguna berhasil diblokir.</string>
+    <string name="user_unblock_success">Blokir pengguna berhasil dibuka.</string>
+
+    <!-- Tahap 6: 35_profil_pengguna -->
+    <string name="user_profile_title">Profil Pengguna</string>
+    <string name="user_profile_verified_ktm">Terverifikasi KTM</string>
+    <string name="user_profile_verified_default">Terverifikasi</string>
+    <string name="user_profile_stat_reports">Laporan Dibuat</string>
+    <string name="user_profile_stat_claims">Klaim Sukses</string>
+    <string name="user_profile_stat_reviews">Ulasan</string>
+    <string name="user_profile_security_title">Validasi Keamanan</string>
+    <string name="user_profile_trusted_tag">Terpercaya</string>
+    <string name="user_profile_ktm">KTM UI</string>
+    <string name="user_profile_whatsapp">WhatsApp</string>
+    <string name="user_profile_email">Email Kampus</string>
+    <string name="user_profile_status_verified">Terverifikasi</string>
+    <string name="user_profile_status_unverified">Belum</string>
+    <string name="user_profile_reviews_title">Ringkasan Ulasan</string>
+    <string name="user_profile_reviews_count">Total %1$d Ulasan</string>
+    <string name="user_profile_satisfaction">100% Puas</string>
+    <string name="user_profile_tips_title">Tips Transaksi Aman</string>
+    <string name="user_profile_tips_desc">Gunakan selalu fitur chat dan pilih titik kumpul resmi di kampus.</string>
+    <string name="user_profile_role_default">Mahasiswa</string>
+    <string name="user_profile_satisfaction_percent">%1$d%% Puas</string>
+    <string name="user_profile_star_row_label">%1$d★</string>
+
+    <!-- Tahap 6: 36_laporkan -->
+    <string name="report_user_title">Laporkan</string>
+    <string name="report_user_badge">Dilaporkan</string>
+    <string name="report_user_choose_reason_title">Pilih Alasan Pelaporan</string>
+    <string name="report_user_choose_reason_desc">Pilih alasan yang paling sesuai agar tim perlindungan temu.in dapat segera memproses investigasi.</string>
+    <string name="report_user_reason_1">Penipuan / Meminta Tebusan Pulsa/Uang</string>
+    <string name="report_user_reason_2">Perilaku Tidak Pantas / Kasar / Mengancam</string>
+    <string name="report_user_reason_3">Barang Palsu / Klaim Bukan Miliknya</string>
+    <string name="report_user_reason_4">Lainnya</string>
+    <string name="report_user_details_label">Keterangan &amp; Bukti (Opsional)</string>
+    <string name="report_user_details_placeholder">Tuliskan keterangan detail laporan Anda...</string>
+    <string name="report_user_char_limit">Maks. 250 karakter</string>
+    <string name="report_user_warning_text">Dengan mengirim laporan ini, pengguna akan langsung diblokir secara permanen dari kontak Anda dan riwayat percakapan diamankan untuk verifikasi tim temu.in.</string>
+    <string name="report_user_btn_submit">Kirim Laporan &amp; Blokir</string>
+    <string name="report_user_btn_cancel">Batal</string>
+    <string name="report_user_btn_back_to_chat">Kembali ke Percakapan</string>
+    <string name="report_user_submitting">Mengirim Laporan...</string>
+    <string name="report_user_success_title">Laporan Terkirim &amp; Pengguna Diblokir</string>
+    <string name="report_user_error_reason_empty">Pilih salah satu alasan pelaporan</string>
+    <string name="report_user_error_block_failed">Laporan berhasil disimpan, tetapi gagal memblokir pengguna. Ketuk untuk mencoba blokir lagi.</string>
+    <string name="report_user_error_report_failed">Gagal mengirim laporan. Ketuk untuk mencoba lagi.</string>
+    <string name="report_user_btn_retry_block">Coba Blokir Lagi</string>
+    <string name="report_user_btn_retry_report">Coba Kirim Laporan Lagi</string>
+    <string name="report_user_warning_highlight">diblokir</string>
+    <string name="report_user_cd_report_flag">Laporan pengguna</string>
+
+    <!-- Alur Navigasi Chat dari Detail & Klaim -->
+    <string name="chat_notice_no_conversation">Percakapan belum tersedia karena belum ada klaim yang disetujui untuk laporan ini.</string>
+    <string name="chat_btn_open_chat">Buka Obrolan</string>
+
+    <!-- Tahap 7: Layar 37 Profil Saya & Layar 43 Dialog Keluar Akun -->
+    <string name="profile_title">Profil Saya</string>
+    <string name="profile_default_name">Pengguna</string>
+    <string name="profile_verified">Terverifikasi</string>
+    <string name="profile_unverified">Belum Terverifikasi</string>
+    <string name="profile_member_since">Anggota Aktif Kampus UI sejak %1$s</string>
+    <string name="profile_stat_reports">Laporan Dibuat</string>
+    <string name="profile_stat_claims">Klaim Sukses</string>
+    <string name="profile_stat_reviews">%1$d Ulasan</string>
+    <string name="profile_reputation_title">Skor Reputasi Tinggi</string>
+    <string name="profile_reputation_title_good">Skor Reputasi Baik</string>
+    <string name="profile_reputation_title_new">Reputasi Komunitas</string>
+    <string name="profile_reputation_subtitle">Tingkat kepuasan berdasarkan ulasan komunitas</string>
+    <string name="profile_reputation_subtitle_rated">Tingkat kepuasan %1$d%% dari %2$d ulasan</string>
+    <string name="profile_reputation_subtitle_empty">Selesaikan serah terima untuk membangun reputasi</string>
+    <string name="profile_reputation_screen_title">Skor Reputasi</string>
+    <string name="profile_section_account_settings">Pengaturan &amp; Data Akun</string>
+    <string name="profile_menu_edit_profile">Edit Informasi Pribadi</string>
+    <string name="profile_screen_edit_profile">Ubah Data Pribadi</string>
+    <string name="profile_menu_identity_verification">Verifikasi Identitas</string>
+    <string name="profile_menu_activity_history">Riwayat Aktivitas</string>
+    <string name="profile_activity_count">%1$d aktivitas</string>
+    <string name="profile_screen_activity_history">Riwayat</string>
+    <string name="profile_menu_security_privacy">Keamanan &amp; Privasi</string>
+    <string name="profile_menu_logout">Keluar Akun</string>
+    <string name="profile_app_version">temu.in Mobile • v%1$s (Build %2$d)</string>
+    <string name="profile_app_legal">Terdaftar &amp; Terlindungi di Indonesia</string>
+    <string name="profile_empty_title">Profil Tidak Ditemukan</string>
+    <string name="profile_empty_desc">Data profil pengguna tidak dapat ditemukan atau belum terdaftar.</string>
+    <string name="profile_cd_avatar">Foto Profil</string>
+    <string name="profile_cd_notification_badge">Ada notifikasi baru</string>
+
+    <!-- Dialog Keluar Akun (Layar 43) -->
+    <string name="logout_dialog_title">Keluar dari Akun?</string>
+    <string name="logout_dialog_subtitle">Kamu harus masuk kembali untuk mengakses laporan dan percakapanmu.</string>
+    <string name="logout_dialog_btn_confirm">Keluar dari Akun</string>
+    <string name="logout_dialog_btn_cancel">Batal</string>
+    <string name="logout_dialog_footer">Sesi akun akan ditutup secara aman.</string>
+    <string name="logout_dialog_cd_icon">Ikon Keluar Akun</string>
+
+    <!-- Tahap 7: Layar 40 & 41 Riwayat Aktivitas -->
+    <string name="history_title">Riwayat Aktivitas</string>
+    <string name="history_tab_reports">Laporan</string>
+    <string name="history_tab_claims">Klaim</string>
+    <string name="history_reports_empty_title">Belum Ada Riwayat Laporan</string>
+    <string name="history_reports_empty_desc">Laporan kehilangan atau penemuan yang Anda buat akan muncul di sini.</string>
+    <string name="history_claims_empty_title">Belum Ada Riwayat Klaim</string>
+    <string name="history_claims_empty_desc">Klaim barang yang pernah Anda ajukan akan muncul di sini.</string>
+    <string name="history_btn_detail">Detail</string>
+    <string name="history_btn_review_claims">Tinjau Klaim</string>
+    <string name="history_btn_view_status">Lihat Status</string>
+    <string name="history_btn_cancel_claim">Batalkan</string>
+    <string name="history_btn_scan_qr">Pindai QR</string>
+    <string name="history_cd_archive">Arsipkan laporan</string>
+    <string name="history_archive_coming_soon">Fitur arsip laporan segera hadir</string>
+    <string name="history_pending_claims_notice">%1$d Klaim perlu ditinjau</string>
+    <string name="history_claim_submitted_time">Diajukan %1$s</string>
+    <string name="history_badge_verified">VERIFIED</string>
+    <string name="history_load_more">Muat lebih banyak</string>
+    <string name="history_delivered_to_owner">Telah diserahkan ke pemilik</string>
+    <string name="history_report_active">Laporan aktif • Menunggu klaim</string>
+    <string name="history_report_processing">Sedang dalam proses serah terima</string>
+    <string name="history_report_cancelled">Laporan dibatalkan</string>
+    <string name="history_contact_finder">Hubungi Penemu</string>
+    <string name="history_cancel_claim_dialog_title">Batalkan Klaim?</string>
+    <string name="history_cancel_claim_dialog_desc">Klaim yang dibatalkan tidak dapat dikembalikan. Anda dapat mengajukan klaim baru selama laporan masih aktif.</string>
+    <string name="history_cancel_claim_dialog_confirm">Ya, Batalkan</string>
+    <string name="history_cancel_claim_dialog_cancel">Tidak</string>
+    <string name="history_cancel_claim_success">Klaim berhasil dibatalkan</string>
+    <string name="history_report_code_format">#TMU-%1$s</string>
+    <string name="history_claim_code_format">#KLM-%1$s</string>
+    <string name="status_diserahkan">Diserahkan</string>
+    <string name="status_kembali">Kembali</string>
+    <string name="status_menunggu">Menunggu</string>
+    <string name="status_siap_ambil">Siap Ambil</string>
+    <string name="status_ditolak">Ditolak</string>
+    <string name="status_batal">Dibatalkan</string>
+
+    <!-- Tahap 7: Layar 44 Notifikasi -->
+    <string name="notification_title">Notifikasi</string>
+    <string name="notification_mark_all_read">Tandai dibaca</string>
+    <string name="notification_filter_all">Semua</string>
+    <string name="notification_filter_unread">Belum Dibaca</string>
+    <string name="notification_empty_title">Belum Ada Notifikasi</string>
+    <string name="notification_empty_desc">Pemberitahuan klaim, pesan, dan pembaruan laporan akan muncul di sini.</string>
+    <string name="notification_empty_unread_title">Semua Sudah Dibaca</string>
+    <string name="notification_empty_unread_desc">Tidak ada notifikasi baru yang belum dibaca saat ini.</string>
+    <string name="notification_error_title">Gagal Memuat Notifikasi</string>
+    <string name="notification_error_desc">Terjadi kendala saat mengambil data notifikasi. Silakan coba lagi.</string>
+    <string name="notification_btn_retry">Coba Lagi</string>
+    <string name="notification_load_more">Muat lebih banyak</string>
+    <string name="notification_unread_indicator">Belum dibaca</string>
+
+    <!-- Tahap 7: Layar 38 Ubah Data Pribadi -->
+    <string name="edit_profile_title">Ubah Data Pribadi</string>
+    <string name="edit_profile_change_photo">Ubah Foto Profil</string>
+    <string name="edit_profile_cd_avatar">Foto profil saat ini</string>
+    <string name="edit_profile_cd_change_photo">Pilih foto profil baru</string>
+    <string name="edit_profile_label_name">Nama Lengkap</string>
+    <string name="edit_profile_badge_required">Wajib</string>
+    <string name="edit_profile_placeholder_name">Masukkan nama lengkap</string>
+    <string name="edit_profile_label_phone">Nomor WhatsApp / HP</string>
+    <string name="edit_profile_badge_verified">Terverifikasi</string>
+    <string name="edit_profile_placeholder_phone">Contoh: 081234567890</string>
+    <string name="edit_profile_placeholder_phone_local">812-8821-5678</string>
+    <string name="edit_profile_label_student_id">Nomor Induk Mahasiswa (NIM)</string>
+    <string name="edit_profile_placeholder_student_id">Contoh: 2006512345</string>
+    <string name="edit_profile_label_email">Alamat Email</string>
+    <string name="edit_profile_placeholder_email">email@kampus.ac.id</string>
+    <string name="edit_profile_cd_email_locked">Email tidak dapat diubah</string>
+    <string name="edit_profile_banner_title">Data Pribadi Dijamin Terlindungi</string>
+    <string name="edit_profile_banner_desc">Data diri anda akan terenkripsi di aplikasi Temu.in</string>
+    <string name="edit_profile_btn_save">Simpan Perubahan</string>
+    <string name="edit_profile_btn_saving">Menyimpan Perubahan...</string>
+    <string name="edit_profile_success">Data pribadi berhasil diperbarui</string>
+    <string name="edit_profile_error_name_empty">Nama lengkap tidak boleh kosong</string>
+    <string name="edit_profile_error_name_too_long">Nama lengkap maksimal 100 karakter</string>
+    <string name="edit_profile_error_phone_invalid">Format nomor HP tidak valid (8-15 digit)</string>
+    <string name="edit_profile_error_student_id_too_long">NIM maksimal 30 karakter</string>
+    <string name="edit_profile_error_student_id_invalid">Format NIM hanya huruf, angka, dan tanda hubung</string>
+    <string name="edit_profile_error_upload">Gagal mengunggah foto. Coba lagi.</string>
+    <string name="edit_profile_error_save">Gagal menyimpan perubahan profil. Silakan coba lagi.</string>
+    <string name="edit_profile_empty_title">Profil Tidak Ditemukan</string>
+    <string name="edit_profile_empty_desc">Data profil pengguna tidak dapat dimuat.</string>
+    <string name="edit_profile_exit_dialog_title">Batalkan Perubahan?</string>
+    <string name="edit_profile_exit_dialog_desc">Perubahan yang Anda buat belum disimpan. Yakin ingin keluar?</string>
+    <string name="edit_profile_exit_dialog_confirm">Keluar</string>
+    <string name="edit_profile_exit_dialog_cancel">Lanjutkan Mengedit</string>
+
+    <!-- Tahap 7: Layar 42 Keamanan & Privasi -->
+    <string name="security_title">Keamanan &amp; Privasi</string>
+    <string name="security_banner_protected_title">Data Terproteksi Aman</string>
+    <string name="security_banner_protected_desc">Hanya informasi penting yang dibagikan ke penemu atau pemilik barang terverifikasi.</string>
+    <string name="security_section_privacy">Pengaturan Privasi</string>
+    <string name="security_item_phone_visibility_title">Visibilitas Nomor Telepon</string>
+    <string name="security_item_phone_visibility_desc">Sembunyikan nomor HP di laporan publik untuk mencegah spam atau penipuan.</string>
+    <string name="security_item_public_profile_title">Tampilkan Profil Publik</string>
+    <string name="security_item_public_profile_desc">Pengguna lain dapat melihat lencana reputasi dan laporan aktif Anda.</string>
+    <string name="security_section_notification">Preferensi Notifikasi</string>
+    <string name="security_item_notify_push_title">Notifikasi Push</string>
+    <string name="security_item_notify_push_desc">Terima pemberitahuan instan di perangkat saat ada aktivitas baru.</string>
+    <string name="security_item_notify_email_title">Notifikasi Email</string>
+    <string name="security_item_notify_email_desc">Terima rangkuman dan konfirmasi penting via email terdaftar.</string>
+    <string name="security_section_account">Keamanan Akun</string>
+    <string name="security_item_2fa_title">Verifikasi Dua Langkah / OTP</string>
+    <string name="security_item_2fa_desc">Kirim kode OTP via WhatsApp atau SMS saat login baru</string>
+    <string name="security_item_change_password_title">Ganti Kata Sandi</string>
+    <string name="security_item_change_password_subtitle">Terakhir diubah %1$s</string>
+    <string name="security_item_devices_title">Daftar Perangkat Aktif</string>
+    <string name="security_item_devices_desc">Kelola sesi masuk di gadget lain</string>
+    <string name="security_item_devices_badge">%1$d Aktif</string>
+    <string name="security_item_block_title">Pengaturan Blokir &amp; Laporkan Pengguna</string>
+    <string name="security_item_block_desc">Daftar kontak dan akun mencurigakan</string>
+    <string name="security_item_block_badge">%1$d Diblokir</string>
+    <string name="security_banner_education_title">Edukasi Keamanan temu.in</string>
+    <string name="security_banner_education_desc">Jangan pernah membagikan kode OTP atau bukti transfer biaya imbalan di luar kesepakatan verifikasi resmi. Tim temu.in tidak pernah meminta kata sandi akun Anda.</string>
+    <string name="security_btn_save">Simpan Perubahan</string>
+    <string name="security_btn_saving">Menyimpan Perubahan...</string>
+    <string name="security_save_success">Pengaturan keamanan dan notifikasi berhasil disimpan</string>
+    <string name="security_save_error">Gagal menyimpan perubahan. Silakan coba lagi.</string>
+    <string name="security_feature_coming_soon">Fitur ini segera hadir</string>
+    <string name="security_devices_screen_title">Daftar Perangkat Aktif</string>
+    <string name="security_block_screen_title">Pengaturan Blokir</string>
+    <string name="security_dialog_change_password_title">Ganti Kata Sandi</string>
+    <string name="security_dialog_change_password_subtitle">Masukkan kata sandi baru untuk akun Anda (minimal 8 karakter).</string>
+    <string name="security_input_new_password_label">Kata Sandi Baru</string>
+    <string name="security_input_new_password_placeholder">Masukkan kata sandi baru</string>
+    <string name="security_input_confirm_password_label">Konfirmasi Kata Sandi Baru</string>
+    <string name="security_input_confirm_password_placeholder">Ulangi kata sandi baru</string>
+    <string name="security_btn_submit_password">Simpan Kata Sandi</string>
+    <string name="security_btn_submitting_password">Menyimpan Sandi...</string>
+    <string name="security_btn_cancel">Batal</string>
+    <string name="security_error_password_too_short">Kata sandi minimal 8 karakter</string>
+    <string name="security_error_password_mismatch">Konfirmasi kata sandi tidak cocok</string>
+    <string name="security_error_password_empty">Kata sandi tidak boleh kosong</string>
+    <string name="security_change_password_success">Kata sandi berhasil diperbarui</string>
+    <string name="security_error_title">Gagal Memuat Pengaturan</string>
+    <string name="security_error_desc">Terjadi kendala saat memuat data keamanan akun. Silakan coba lagi.</string>
+    <string name="security_btn_retry">Coba Lagi</string>
+    <string name="security_empty_title">Pengaturan Tidak Tersedia</string>
+    <string name="security_empty_desc">Data pengguna tidak ditemukan.</string>
+    <string name="security_last_changed_fallback">beberapa saat lalu</string>
+    <string name="security_cd_back">Kembali</string>
+    <string name="security_cd_section_privacy">Ikon Pengaturan Privasi</string>
+    <string name="security_cd_section_notification">Ikon Preferensi Notifikasi</string>
+    <string name="security_cd_section_account">Ikon Keamanan Akun</string>
+
+    <!-- Tahap 7: Layar 39 Verifikasi Identitas -->
+    <string name="identity_title">Verifikasi Identitas</string>
+    <string name="identity_cd_help">Bantuan &amp; Privasi Identitas</string>
+    <string name="identity_status_verified_title">Akun Terverifikasi</string>
+    <string name="identity_status_verified_desc">Valid hingga %1$s</string>
+    <string name="identity_status_verified_desc_active">Identitas resmi aktif dan terverifikasi</string>
+    <string name="identity_status_verified_badge">Aktif</string>
+    <string name="identity_status_pending_title">Menunggu Verifikasi</string>
+    <string name="identity_status_pending_desc">Dokumen Anda sedang ditinjau oleh tim kami. Proses biasanya 1x24 jam.</string>
+    <string name="identity_status_pending_badge">Menunggu</string>
+    <string name="identity_status_rejected_title">Verifikasi Ditolak</string>
+    <string name="identity_status_rejected_desc">Alasan: %1$s</string>
+    <string name="identity_status_rejected_default_reason">Dokumen tidak memenuhi kriteria</string>
+    <string name="identity_status_rejected_badge">Ditolak</string>
+    <string name="identity_status_unverified_title">Belum Terverifikasi</string>
+    <string name="identity_status_unverified_desc">Unggah dokumen untuk validasi identitas resmi.</string>
+    <string name="identity_status_unverified_badge">Belum Ada</string>
+    <string name="identity_section_doc_types">Jenis Dokumen Terdaftar</string>
+    <string name="identity_doc_ktp">KTP</string>
+    <string name="identity_doc_ktm">KTM / Mahasiswa</string>
+    <string name="identity_doc_sim">SIM</string>
+    <string name="identity_doc_paspor">Paspor</string>
+    <string name="identity_section_verified_docs">Dokumen Terverifikasi</string>
+    <string name="identity_section_docs_unverified">Dokumen Identitas</string>
+    <string name="identity_accuracy_badge">Teruji</string>
+    <string name="identity_default_user_name">Pengguna temu.in</string>
+    <string name="identity_number_not_available">Belum tersedia</string>
+    <string name="identity_cd_secure_doc">Dokumen tersimpan aman</string>
+    <string name="identity_cd_verified_face">Wajah terverifikasi</string>
+    <string name="identity_doc_swafoto">SWAFOTO</string>
+    <string name="identity_swafoto_match">Cocok</string>
+    <string name="identity_swafoto_verified">Wajah terverifikasi</string>
+    <string name="identity_swafoto_pending">Menunggu tinjauan</string>
+    <string name="identity_swafoto_rejected">Perlu foto ulang</string>
+    <string name="identity_swafoto_not_uploaded">Belum diunggah</string>
+    <string name="identity_section_community_badge">Lencana di Komunitas</string>
+    <string name="identity_preview_label">Pratinjau</string>
+    <string name="identity_badge_verified">Terverifikasi</string>
+    <string name="identity_badge_unverified">Belum Terverifikasi</string>
+    <string name="identity_default_campus_role">Mahasiswa Universitas Indonesia</string>
+    <string name="identity_btn_update">Perbarui Dokumen Identitas</string>
+    <string name="identity_btn_submit">Unggah Dokumen Identitas</string>
+    <string name="identity_btn_retry_submit">Ajukan Ulang Verifikasi</string>
+    <string name="identity_last_updated">Terakhir diperbarui %1$s</string>
+    <string name="identity_empty_title">Belum Ada Verifikasi Identitas</string>
+    <string name="identity_empty_desc">Akun Anda belum memiliki dokumen verifikasi identitas. Dapatkan lencana terverifikasi untuk meningkatkan kepercayaan sesama pengguna.</string>
+    <string name="identity_btn_start_verify">Mulai Verifikasi</string>
+    <string name="identity_error_title">Gagal Memuat Verifikasi</string>
+    <string name="identity_error_desc">Terjadi kendala saat memuat status identitas Anda. Silakan coba lagi.</string>
+    <string name="identity_sheet_title">Unggah Dokumen Identitas</string>
+    <string name="identity_sheet_subtitle">Pilih jenis dokumen dan unggah foto asli</string>
+    <string name="identity_upload_doc_title">Foto Dokumen Asli</string>
+    <string name="identity_upload_doc_hint">Format JPG/PNG, maks 5MB. Foto dikompres otomatis.</string>
+    <string name="identity_upload_selfie_title">Swafoto (Selfie) dengan Dokumen</string>
+    <string name="identity_upload_selfie_hint">Pegang dokumen di dekat wajah dengan pencahayaan jelas.</string>
+    <string name="identity_btn_change_photo">Ganti Foto</string>
+    <string name="identity_btn_choose_photo">Pilih Foto</string>
+    <string name="identity_privacy_note">Dokumen identitas Anda dienkripsi dan disimpan di penyimpanan privat. Hanya digunakan untuk validasi akun resmi temu.in.</string>
+    <string name="identity_btn_send_docs">Kirim Dokumen</string>
+    <string name="identity_btn_sending_docs">Mengompres &amp; Mengirim...</string>
+    <string name="identity_submit_success">Pengajuan verifikasi berhasil dikirim dan sedang ditinjau.</string>
+    <string name="identity_submit_error">Gagal mengirim dokumen. Silakan coba lagi.</string>
+    <string name="identity_error_no_doc">Harap pilih foto dokumen identitas terlebih dahulu</string>
+    <string name="identity_dialog_help_title">Privasi &amp; Keamanan Identitas</string>
+    <string name="identity_dialog_help_desc">Dokumen identitas Anda bersifat sangat rahasia. Sesuai standar keamanan temu.in, dokumen disimpan di bucket privat identity-docs, tidak dicatat di logcat, tidak di-cache di penyimpanan publik, dan tidak ditampilkan pada notifikasi umum.</string>
+    <string name="identity_dialog_help_close">Mengerti</string>
+</resources>
